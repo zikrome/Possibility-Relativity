@@ -456,7 +456,7 @@ Parts of this model have been reached by other routes. These should be cited and
 - particles as sign patterns: SO(10) theories (H. Georgi; H. Fritzsch and P. Minkowski)
 - the thirteenth carrier: "B - L" extensions of the Standard Model
 - gravity from finite capacity: "Causal Capacity Relativity" (thesis draft, GitHub user
-j10leblanc), whose gravity count appears to match 3.1. Seen only in excerpts so far.
+j10leblanc), whose gravity count appears to match 3.1. Seen only in excerpts so far and not seen until after searching for titles for the framework. Key differences seen, needs closer look, but included here as we may be onto something similar)
 
 ## 10. Checks
 
