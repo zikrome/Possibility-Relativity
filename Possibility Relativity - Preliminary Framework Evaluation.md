@@ -1,366 +1,228 @@
-# Possibility Relativity — Framework Evaluation
+# Possibility Relativity | A critical review of version 2.0
 
-> An evaluation of current files:
+An independent reading of the [model](possibility_relativity_new.md) and its [speculative companion](possibility_relativity_speculative_new.md), both dated December 23, 2026.
 
-**Documents evaluated:** *Possibility Relativity, Core Model v1.2* and *Possibility Relativity: Speculative Parts v1.0*, dated December 23, 2026.
+**My assessment:** Possibility Relativity has a useful organizing idea and a specific physical conjecture worth investigating. The organizing idea is that a fraction of available states can describe several familiar physical quantities. The conjecture is that energy contributes to gravity only when its location is sufficiently defined relative to an observer. The draft gives the first idea considerably more mathematical support than the second. The second is where I would concentrate the next version.
 
-> [!IMPORTANT]
-> This assessment distinguishes mathematical correspondence, physical interpretation, and independent empirical evidence. It is based on the supplied documents, not an independent audit of the verification scripts, a peer-reviewed assessment, or a verification of the quoted experimental measurements.
+The most important passage is easy to miss. In **companion §8.10(h)**, the author asks whether the energy inside a region can be definite even when the positions of the individual particles are indefinite. The answer could change the model's predictions for radiation, cosmology, and laboratory experiments. I would move this question to the opening of the model.
 
 ## Contents
 
-- [1. Overall assessment](#1-overall-assessment)
-- [2. Central principle](#2-central-principle)
-- [3. Gravity and relativity](#3-gravity-and-relativity)
-- [4. Quantum field theory](#4-quantum-field-theory)
-- [5. Matter and interactions](#5-matter-and-interactions)
-- [6. Speculative results](#6-speculative-results)
-- [7. Parameter economy](#7-parameter-economy)
-- [8. Consistency and falsifiability](#8-consistency-and-falsifiability)
-- [9. Research priorities](#9-research-priorities)
-- [10. Conclusion](#10-conclusion)
+- [What the framework achieves](#what-the-framework-achieves)
+- [Gravity and the missing source rule](#gravity-and-the-missing-source-rule)
+- [A photon in a box](#a-photon-in-a-box)
+- [Quantum amplitudes and collapse](#quantum-amplitudes-and-collapse)
+- [Particles and parameter fits](#particles-and-parameter-fits)
+- [The magnetic field proposal](#the-magnetic-field-proposal)
+- [Other claims worth separating](#other-claims-worth-separating)
+- [Priorities for the next draft](#priorities-for-the-next-draft)
+- [Scope and references](#scope-and-references)
 
----
+## What the framework achieves
 
-## 1. Overall assessment
+The draft uses the words *place*, *shell*, *filling*, and *turn* across several branches of physics. This makes it possible to ask the same question in each setting. What is being counted, and what prevents the count from changing?
 
-**Possibility Relativity is an interesting candidate for a unifying conceptual framework. In its present form, it is stronger as a structural reinterpretation of established physics than as an independently predictive theory.**
+| Claim | What I think the draft establishes | What would strengthen it |
+| --- | --- | --- |
+| Finite shells | The proposed raising rule gives a concrete algebra with useful limiting cases. | Show how independent shells combine and why different particle species have different capacities. |
+| Gravity | The proposed counts reproduce the familiar compactness factor. | Define a conserved source for states whose positions are indefinite. |
+| Motion and phase | One angle gives a compact description of complementary shares. | Derive how those shares evolve during interactions. |
+| Particle charges | A short sign table organizes one family, including a right-handed neutrino. | Explain why nature selects these signs, charge coefficients, and allowed transformations. |
+| Galaxy rotation | The magnetic proposal gives a numerical density from a field measurement. | Predict independent galaxies with a fixed rule and quantified uncertainties. |
 
-| Area | Assessment |
-| :--- | :--- |
-| Central concept | Coherent organizing principle |
-| General relativity | Promising conditional reformulation |
-| Special relativity | Intuitive interpretation of relativistic motion |
-| Quantum field theory | Reproduces familiar structures while assuming key foundations |
-| Particle classification | Interesting structural correspondence |
-| Force unification | Partial; overlaps existing gauge-theory extensions |
-| Fundamental constants | Largely unexplained |
-| Cosmology | Highly speculative |
-| Falsifiability | Present, but limited in distinguishing alternatives |
-| Scientific transparency | A notable strength |
+### The strongest calculation in the draft
 
-The separation between the core and speculative documents is valuable. Assumptions, derived claims, unobserved predictions, incompatible branches, and failed numerical relationships are identified rather than presented as equally established.
-
-## 2. Central principle
-
-The framework proposes that dimensions have finite capacity. If $n$ of $N$ possible states are occupied, define
-
-$$
-f=\frac{n}{N}=\frac{\text{used}}{\text{possible}}.
-$$
-
-A relative limiting rate is then expressed as
-
-$$
-c_{\mathrm{relative}}=c\sqrt{1-f}.
-$$
-
-The limiting cases are
+In model §2, let $N$ be shell capacity and $n$ the occupation. If lowering is the adjoint of raising, the two orders of operation give
 
 $$
 \begin{aligned}
-f=0 &\implies c_{\mathrm{relative}}=c,\\
-f\to1^- &\implies c_{\mathrm{relative}}\to0.
+aa^\dagger|n\rangle &=(n+1)(1-n/N)|n\rangle,\\
+a^\dagger a|n\rangle &=n[1-(n-1)/N]|n\rangle.
 \end{aligned}
 $$
 
-The model interprets this as a common way to describe constraints on physical processes. Its local value of $c$ is not proposed to vary between freely falling observers.
-
-The main open question is whether capacity is an independently defined physical quantity or a reparameterization of familiar geometric and quantum quantities. A physical model needs an explicit state space, an occupancy rule, transformation laws, and dynamics governing how occupation changes.
-
-## 3. Gravity and relativity
-
-### 3.1 Gravitational counting
-
-The core assumes two counts for a sphere of areal radius $r$ containing energy $E$:
+Subtracting gives
 
 $$
-N=\frac{\pi r^2}{L_P^2},
-\qquad
-n=\frac{2\pi rE}{\hbar c},
-\qquad
+[a,a^\dagger]|n\rangle=\left(1-\frac{2n}{N}\right)|n\rangle.
+$$
+
+This is a genuine consequence of the stated rule. A reader can verify it without accepting the cosmology or the interpretation of measurement. At $N=1$ the shell holds at most one excitation. That local restriction leaves a separate question about exchange between distinct modes. The draft appropriately lists the exchange sign as an input in §4.
+
+I would use this calculation as the standard for every **[OUT]** claim. A reader should be able to identify the assumptions, repeat the steps, and see exactly where a different assumption would change the answer.
+
+## Gravity and the missing source rule
+
+### What follows from the counts
+
+Model §3.1 assumes two counts. Calling them $P$ and $U$ gives
+
+$$
+P=\frac{\pi r^2}{L_P^2},\qquad
+U=\frac{2\pi rE}{\hbar c},\qquad
 L_P^2=\frac{\hbar G}{c^3}.
 $$
 
 Their ratio is
 
 $$
-f=\frac{n}{N}
-=\frac{2GE}{rc^4}.
+f=\frac{U}{P}=\frac{2GE}{rc^4}.
 $$
 
-For $E=Mc^2$ this becomes
+For $E=Mc^2$, this becomes $2GM/(rc^2)$. The cancellation of $\hbar$ is appealing. It also makes the role of the inputs clear. The area law, energy scaling, and numerical coefficients already fix the normalization of the result. A deeper derivation would explain why those two counts must have those particular forms.
+
+The small-sphere argument in §3.2 has a useful logical structure. If the contraction of a single symmetric tensor vanishes for every timelike observer, the tensor vanishes. Ten suitably independent measurements suffice in four dimensions. The key word is *single*. All observers must be evaluating compatible components of the same object for this argument to work. The geometry also needs a specified spatial slice and conditions under which the extrinsic-curvature terms in the Gauss relation vanish at the point.
+
+### Where version 2.0 changes the problem
+
+Section 12 allows observers with different records to disagree about whether particular energy occupies space. That creates a concrete mathematical obligation. Can their assigned energy densities all be obtained from one tensor?
+
+For example, in a local orthonormal frame with $c=1$, boosts along one axis give
 
 $$
-f=\frac{2GM}{rc^2}=\frac{r_s}{r}.
+\rho(v)=\gamma^2\left(T_{00}+2vT_{01}+v^2T_{11}\right),
+\qquad \gamma=(1-v^2)^{-1/2}.
 $$
 
-For a static, spherical vacuum exterior, the proposed relative clock rate agrees with the familiar Schwarzschild factor:
+This gives a direct check. Calculate the assigned density for several observers at the same event. After dividing by $\gamma^2$, the results must lie on a single quadratic in $v$ if they describe one tensor. Two observers with identical four-velocities and different records provide an even simpler case. If they assign different densities, the draft needs a rule relating their respective geometries when they compare records.
+
+There is a second constraint. With constant $G$ and $\Lambda$, the Einstein equation implies local conservation through the contracted Bianchi identity [1].
 
 $$
-\frac{d\tau}{dt}=\sqrt{1-\frac{2GM}{rc^2}}.
+G_{\mu\nu}+\Lambda g_{\mu\nu}=\frac{8\pi G}{c^4}T^{\mathrm{eff}}_{\mu\nu}
+\quad\Longrightarrow\quad
+\nabla_\mu T_{\mathrm{eff}}^{\mu\nu}=0.
 $$
 
-Likewise, radial proper length on a constant-time slice is
+Model §12.2 conserves a count across space and the probability dimension. Local conservation also requires a description of energy and momentum flux at emission, during transit, and at absorption. The draft does not yet supply that description. A compensating contribution could restore conservation, but its gravitational effect would have to be calculated. It might restore some of the effects that the model currently predicts will disappear.
+
+## A photon in a box
+
+Consider a perfectly reflecting, isolated box. An excited atom inside emits a photon of energy $E_\gamma$. The photon travels through the box and is later absorbed. The photon can be known to remain inside the box while its position within the box remains indefinite.
+
+This combines the bound-electron argument in model §12.4 with the free-light argument in §12.2. It exposes three possible readings.
+
+| Reading | During transit | Consequence |
+| --- | --- | --- |
+| Count only localized energy | The photon drops out of the spatial source. | Explain how the exterior field responds and how local conservation holds. |
+| Count definite regional totals | The whole box retains the photon's energy. | Specify how nested regions contribute without double-counting. |
+| Assign sources separately for each observer | The assignment can depend on available records. | Predict the records of two observers when they later meet. |
+
+I favor examining the **regional-total reading first** because the model already uses it for bound matter. It has a surprising consequence. A large region of free radiation could count gravitationally even if no photon has an individually definite position. That could weaken the proposed cosmological difference in §12.10.
+
+A simple calculation makes the problem sharper. Suppose each of $N$ independent photons has probability $p$ of being in a chosen subregion. For equal photon energies, the number $K$ inside has relative spread
 
 $$
-d\ell=\frac{dr}{\sqrt{1-\frac{2GM}{rc^2}}}.
+\frac{\sigma_K}{\langle K\rangle}
+=\sqrt{\frac{1-p}{Np}}.
 $$
 
-The correspondence is useful, but neither the counting rules nor the geometric interpretation have yet been derived from a microscopic capacity model. The vanishing Schwarzschild-coordinate clock factor at $r=r_s$ also does not establish that local physical processes stop at the horizon.
+For $p=1/2$ and $N=10^{12}$, the relative spread is one part per million. For the enclosing box, $p=1$ and the spread is exactly zero. The model must say whether gravity responds to exact certainty, a threshold, or a continuous function of uncertainty. Each choice behaves differently as the region grows. This example assumes independent occupations and serves as a diagnostic. Correlated radiation requires its own calculation.
 
-### 3.2 Einstein's field equation
+**The most useful next result would be a plot of the predicted exterior gravitational field throughout this cycle**, including the atom, photon, recoil, and wall stresses. Even an answer identical to general relativity would establish which interpretation survives.
 
-The core relates the small-sphere filling to curvature and to the stress-energy tensor:
+## Quantum amplitudes and collapse
 
-$$
-f_{\mathrm{geometry}}=\frac{r^2}{3}G_{ab}u^a u^b,
-$$
+The pair-count formula in model §12.5 is an exact identity for equally weighted paths with unit phase factors.
 
 $$
-f_{\mathrm{counting}}=\frac{8\pi G}{3c^4}r^2T_{ab}u^a u^b+\frac{r^2}{R^2}.
+\left|\frac1N\sum_{j=1}^N e^{i\phi_j}\right|^2
+=\frac1{N^2}\sum_{j,k}\cos(\phi_j-\phi_k).
 $$
 
-Equating these expressions, using the core's signature convention $g_{ab}u^a u^b=-1$ and defining $\Lambda=3/R^2$, gives
+It measures phase alignment. For two equal paths with relative phase $\Delta\phi$, the expression reduces to $\cos^2(\Delta\phi/2)$. The draft's language of agreeing and opposing pairs is helpful here, provided the intermediate cosine weights are retained.
+
+The difficulty appears when there are several possible outcomes. Imagine a balanced interferometer adjusted so that the two detector probabilities are each $1/2$. Neither output is full under the proposed probability criterion, yet an ideal single-photon trial produces one detector record. Conditioning on that record makes the observed outcome certain. The missing step is the physical process that selects a record with the correct frequency.
+
+I would ask the model to calculate three things for the same apparatus.
+
+1. The probabilities of both outcomes for arbitrary path weights and phase.
+2. The change in interference when a detector acquires partial path information.
+3. The joint records of observers who interact with the apparatus at different times.
+
+The same issue arises in the proposed gravity-mediated entanglement experiment. A useful prediction would give the phase and visibility as functions of separation, mass, and interaction time, including the point at which the gravitational response counts as a record. The literature contains competing arguments about what such an observation would establish [2–3]. A quantitative comparison would make the proposal much easier to distinguish from other accounts.
+
+## Particles and parameter fits
+
+The charge table in §5.1 is a concise way to organize the particle states. The extra charge $X$ assigns $1/3$ to quarks and $-1$ to leptons. Those are the familiar baryon-minus-lepton assignments. The key research question is whether the shell rules independently select this extension and exclude alternatives.
+
+The quark-chain fit in companion §1.1 deserves priority among the numerical proposals. Seven continuous inputs for ten observables can impose real constraints. The companion also reports two different error conventions, a search over matrix shapes, and a missing reproduction script for the quoted $\chi^2=15.9$. These details limit what the reported agreement establishes.
+
+A useful replication package would include the mass definitions, energy scale, covariance matrix, matrix-selection history, and executable fit. Freeze the model before evaluating held-out quantities. Running the same fitted inputs to another energy is a consistency check when both predictions and comparison values come from the same evolution equations. An independently measured quantity would carry more weight.
+
+The competing top-mass estimates in §§1.2–1.3 also need a common mass definition and uncertainty budget. A more precise measurement can discriminate between them only when the theory uncertainties and conversion errors are small enough.
+
+## The magnetic field proposal
+
+Companion §10.7 proposes that magnetic energy determines the additional gravitating energy density. In Gaussian cgs units, the proposed relation is
 
 $$
-\left(G_{ab}+\Lambda g_{ab}-\frac{8\pi G}{c^4}T_{ab}\right)u^a u^b=0.
+u_{\mathrm{extra}}=\alpha^{-4}\frac{B^2}{8\pi}.
 $$
 
-If this holds for every timelike observer direction, the symmetric tensor in parentheses vanishes:
+### An independent numerical check
+
+Using the draft's multiplier $3.5265\times10^8$, a field of $6\,\mu\mathrm G$, and $1\,\mathrm{GeV}=1.602176634\times10^{-3}\,\mathrm{erg}$ gives
 
 $$
-\boxed{G_{ab}+\Lambda g_{ab}=\frac{8\pi G}{c^4}T_{ab}}
+u_{\mathrm{extra}}
+=\frac{(3.5265\times10^8)(6\times10^{-6})^2}
+{8\pi(1.602176634\times10^{-3})}
+\approx0.3153\,\mathrm{GeV/cm^3}.
 $$
 
-This is a compelling organizational feature of the framework. However, the argument is conditional on the assumed small-sphere geometric relation, counting prescription, smooth-spacetime limit, and identification of the stress-energy source. The complete geometric argument would need independent verification.
+That reproduces the local value in the companion. The manuscript quotes $0.355\,\mathrm{GeV/cm^3}$ as the density needed by its orbital model. The calculation below shows how much the assumed field matters.
 
-Recovering the equation is not equivalent to obtaining a new test of it. All solutions that follow solely from the same Einstein equation under the same assumptions are shared with general relativity.
+| Field strength | Predicted energy density | Difference from the quoted target |
+| ---: | ---: | ---: |
+| 5 μG | 0.219 GeV/cm³ | −38% |
+| 6 μG | 0.315 GeV/cm³ | −11% |
+| 7 μG | 0.429 GeV/cm³ | +21% |
 
-### 3.3 Motion
+The field needed to hit the target is about $6.37\,\mu\mathrm G$. That is a useful sensitivity estimate. The author records that the required multiplier was already known approximately when $137^4$ was selected. I agree with the draft's decision to treat this as exploratory.
 
-The core's motion postulate recovers the familiar special-relativistic factor:
+### Why the shape matters more than the local match
 
-$$
-\frac{d\tau}{dt}=\sqrt{1-\frac{v^2}{c^2}}.
-$$
+For a spherical distribution with $B\propto r^{-1}$, the model gives $u_{\mathrm{extra}}\propto r^{-2}$. Its enclosed mass then grows linearly with radius, making its contribution to $v_c^2=GM(<r)/r$ constant. Several points on a flat rotation curve therefore test much the same slope assumption.
 
-In the Schwarzschild exterior, the combined gravitational and transverse-motion expression is
+A real galaxy offers a stronger test. Magnetic energy concentrated in a disk and the same energy distributed through a spherical halo produce different gravitational fields. The local rule should predict the three-dimensional source before anyone fits the orbit speeds.
 
-$$
-\frac{d\tau}{dt}=\sqrt{1-f-\frac{v^2}{c^2}},
-$$
+1. Select galaxies with both independent magnetic-field constraints and measured rotation curves. SPARC supplies a starting set of rotation curves and baryonic models [4]. Magnetic data must be obtained separately.
+2. Fix the multiplier, field reconstruction method, vertical distribution, and outer boundary before examining residuals.
+3. Compute the gravitational potential from the resulting distribution. Include ordinary matter and propagate field uncertainties.
+4. Publish failures alongside successes. Give special attention to systems with similar visible mass but substantially different field strengths.
 
-with the velocity interpreted as the transverse coordinate speed relative to the chosen exterior time coordinate, not the speed measured by a local static observer. Establishing how capacity and motion transform under coordinate and observer changes is essential before treating this relation as universal.
+The decisive theoretical question is where the additional energy comes from. The draft proposes temporary transfer from the Higgs sector. To predict the standing density, it needs a transfer rate, a residence time, and an account of the stress-energy remaining in that sector. Otherwise the multiplier specifies the amount the mechanism is being asked to explain.
 
-## 4. Quantum field theory
+## Other claims worth separating
 
-The framework adopts path amplitudes and an outcome-frequency rule of the familiar form:
+| Proposal | Assessment |
+| --- | --- |
+| One distance and a complex turn | The count $2n-3$ for generic configurations with $n\ge2$ is a useful geometric check. Granting two angular coordinates and three global rotations already supplies much of the desired structure. Deriving the metric and the rotation group would strengthen the dimensional claim. |
+| Maximum acceleration | Setting the acceleration length $c^2/a$ equal to $\hbar/(mc)$ gives $a=mc^3/\hbar$. The equality of those lengths is the physical assumption that needs justification. |
+| Maximum energy and clock ratio | For a massive particle, $E=\gamma mc^2$ and finite $E_{\max}$ imply $v_{\max}=c\sqrt{1-(mc^2/E_{\max})^2}<c$ whenever the cap permits the particle. The claim that a massive object reaches $c$ at finite energy requires a change to the stated dispersion relation or a different endpoint. |
+| Flatness | Recovering total filling of one after imposing flatness is a consistency check. Deriving flatness requires an independent reason the largest grid must be full, including an explanation of why curved solutions are excluded. |
+| Black-hole release | The ideal-surface calculation is worth keeping. Label the temperature law and ideal emission law separately. Both enter §14.1, despite the section title saying one added input per result. |
+| Microwave background tilt | The companion distinguishes an older numerical fit from a newer physical interpretation. Keep them separate until the new method yields a spectrum and a numerical tilt from specified inputs. |
 
-$$
-\mathcal A=\sum_{\text{indistinguishable paths}}e^{iS/\hbar},
-\qquad
-P\propto|\mathcal A|^2.
-$$
+## Priorities for the next draft
 
-The finite-shell algebra is expressed as
+| Priority | Deliverable | What would count as progress |
+| --- | --- | --- |
+| 1 | A precise definition of *defined in a region* | The same rule handles a bound electron, a photon in a box, and a radiation bath. |
+| 2 | A conserved gravitational source | The emission and absorption calculation balances energy and momentum locally and gives compatible observer records. |
+| 3 | A measurement model | A two-output experiment produces normalized probabilities and individual records without assuming which outcome occurred. |
+| 4 | One frozen observational prediction | A new data set tests a numerical rule fixed in advance, with a stated failure criterion. |
 
-$$
-a^+|n\rangle=\sqrt{(n+1)\left(1-\frac{n}{N}\right)}\,|n+1\rangle,
-$$
+I would also split **[OUT]** into three labels. **Derived** would mark a result proved from explicit premises. **Reformulated** would identify a known equation expressed in the model's variables. **Proposed** would flag a physical interpretation that still needs a dynamical rule. This would make the strongest results easier to find and the open work easier to pursue.
 
-$$
-[a,a^+]=1-2f.
-$$
+**Bottom line.** I would describe version 2.0 as a speculative framework with several reproducible mathematical relationships and an unresolved theory of gravitational sourcing. The most promising question is whether certainty about a whole region can coexist with uncertainty about its parts in a way that changes a measurable gravitational field. The photon-in-a-box calculation would make that question precise enough for another researcher to test.
 
-In the stated low-occupancy limit, the commutator approaches the bosonic oscillator form. The core assigns a single available place to matter modes, so that their ladder operators satisfy
+## Scope and references
 
-$$
-aa^++a^+a=1.
-$$
+This review covers the two supplied drafts. I checked selected algebra and the magnetic-density conversion directly. I did not run the referenced simulation scripts, reproduce the global fits, or independently verify every measurement quoted in the manuscripts. The proposed tests and editorial labels are my recommendations.
 
-This provides a possible organizing connection between finite occupancy and different field statistics. Nevertheless, the fermionic anticommutation relations between distinct modes, relativistic covariance, field locality, and continuum limit need to be established, not merely imposed.
-
-The same applies to the relativistic energy-momentum relation
-
-$$
-E^2=p^2c^2+m^2c^4.
-$$
-
-Reproducing these structures is useful; deriving them from one capacity principle would be a much stronger unification.
-
-## 5. Matter and interactions
-
-### 5.1 Sign patterns
-
-The core classifies matter using six signs:
-
-$$
-s=(\underbrace{s_1,s_2,s_3}_{\text{color}}\mid
-\underbrace{s_4,s_5}_{\text{weak}}\mid
-\underbrace{s_6}_{\text{hand}}),
-\qquad s_i\in\{-1,+1\}.
-$$
-
-An inversion rule retains half the $2^6=64$ possible patterns, leaving 32 states per family: 16 particle states and 16 antiparticle states.
-
-Its charge assignments are
-
-$$
-\begin{aligned}
-Y&=-\frac{s_1+s_2+s_3}{6}+\frac{s_4+s_5}{4},\\
-T&=\frac{s_4-s_5}{4},\\
-Q&=Y+T,\\
-X&=-\frac{s_1+s_2+s_3}{3}.
-\end{aligned}
-$$
-
-This compact rule organizes the familiar charge assignments and introduces a right-handed neutrino partner.
-
-The resulting organization overlaps existing SO(10)-inspired classifications and baryon-minus-lepton ($B-L$) extensions. Its potential novelty would be a derivation of the sign structure and allowed transformations from finite capacity, rather than the classification itself.
-
-### 5.2 Force carriers
-
-The stated carrier count is
-
-$$
-8+3+1+1=13.
-$$
-
-| Carriers | Count |
-| :--- | ---: |
-| Strong | 8 |
-| Weak | 3 |
-| Hypercharge | 1 |
-| Additional $X$ carrier | 1 |
-
-The core's $X$ charge assignments correspond to $B-L$: quarks carry $1/3$ and leptons carry $-1$. The extra carrier is massless in the core branch, but its strength is not fixed.
-
-The framework needs a derivation of the permitted gauge group, representations, and dynamics. Showing that anomaly sums vanish for the proposed particle content is necessary but is not sufficient to establish a unique underlying theory.
-
-## 6. Speculative results
-
-### 6.1 Quark mass matrix
-
-The most promising speculative candidate is the proposed reduction of the quark sector from ten adjustable quantities to seven.
-
-The companion document proposes the chain-shaped matrix
-
-$$
-M=\begin{pmatrix}
-0&A&0\\
-A&D&B\\
-0&B&1
-\end{pmatrix},
-$$
-
-with $D_u=0$, $D_d=-A_d$, scales for the two matrices, and one independent phase on the second link. The displayed matrix is schematic; the full phase and mass-diagonalization conventions must be specified to reproduce the fit.
-
-The reduction is
-
-$$
-\frac{10-7}{10}\times100\%=30\%.
-$$
-
-This is potentially meaningful parameter economy. The companion reports agreement with masses, mixing angles, and the matter-antimatter mixing measure, but also notes that the reported chi-squared of 15.9 is not reproduced by the supplied scripts and error ranges differ.
-
-The key next step is an independently reproducible fit with specified inputs, covariance, renormalization scale, objective function, and a test selected before fitting.
-
-### 6.2 Top mass and the heat count
-
-Two proposed relationships give different estimates for the top mass, using the values quoted in the companion:
-
-| Proposal | Reported top mass (GeV) |
-| :--- | ---: |
-| Higgs filling midpoint | $172.65\pm0.33$ |
-| Fine-structure/heat count | $173.44\pm0.42$ |
-| Measurement quoted in the notes | $172.57\pm0.29$ |
-
-These are interesting numerical observations. The central estimates differ by $0.79\,\mathrm{GeV}$, and the companion explicitly acknowledges both the number of attempted relationships and the absence of a mechanism for some of them.
-
-In particular,
-
-$$
-\alpha^{-1}(3.6\times10^{17}\,\mathrm{GeV})\approx106.65
-$$
-
-is compared with a weighted particle count of $106.75$. Numerical proximity alone does not establish why these quantities should be equal. No independent verification of the running-coupling or mass calculations was performed here.
-
-### 6.3 Competing slot branches
-
-The optional second slot changes the physical implications substantially.
-
-| Feature | No second slot (core) | Second slot (speculative) |
-| :--- | :--- | :--- |
-| Additional carrier | Massless | Massive |
-| Neutrinos | Dirac in the core | Majorana in this branch |
-| Neutrinoless double beta decay | Forbidden by the stated core charge conservation | Permitted |
-| Heat-count relationships | Retained as speculative candidates | Fail as written or need additional assumptions |
-
-The second branch invokes the familiar seesaw relation:
-
-$$
-m_\nu\simeq\frac{m_D^2}{M_R}.
-$$
-
-The important research question is whether the rules determine which branch is physically realized, rather than allowing the choice to depend on the measurements.
-
-### 6.4 Cosmology
-
-The matching cascade, CMB tilt, neutron-star relationships, and dark-energy interpretation are exploratory. The companion acknowledges trial counts, fitted quantities, unresolved mechanisms, and an explicit conflict in the proposed dark-energy interpretation.
-
-These results should stay outside the core until their dynamics, assumptions, statistical significance, and independent predictions are established.
-
-## 7. Parameter economy
-
-The core's accounting is:
-
-| Framework | Measured inputs |
-| :--- | ---: |
-| GR + Standard Model with neutrino masses, as counted in the core | 28 |
-| Possibility Relativity core | 29–31 |
-| Core if the seven-parameter quark proposal were established | 26–28 |
-
-In the core, the extra carrier introduces one to three additional inputs. The possible three-input reduction is conditional on the speculative fit and is not an achieved reduction in the core.
-
-The current advantage is predominantly conceptual rather than numerical.
-
-## 8. Consistency and falsifiability
-
-The core reports **41 successful checks**, separated into computed tests, measurement comparisons, and arithmetic checks. These are valuable for establishing internal consistency and detecting implementation mistakes.
-
-They should not be interpreted as 41 independent confirmations of the physical framework. Tests that reproduce GR or established Standard Model results are passed equally by those theories, and internal checks cannot substitute for empirical discrimination.
-
-A useful prediction would specify an observable $O$, a discrepancy relative to the established theory, and an uncertainty or parameter range:
-
-$$
-\Delta O=O_{\mathrm{PR}}-O_{\mathrm{standard}}.
-$$
-
-Ideally, the framework fixes a nonzero $\Delta O$ before the relevant measurement, with a quantitative criterion that rules out the proposed mechanism if not observed.
-
-The additional $B-L$ carrier is experimentally relevant, but its existence would not uniquely verify Possibility Relativity because other theories also predict such a carrier. Its unconstrained coupling further limits the ability of a null result to exclude the model.
-
-## 9. Research priorities
-
-1. **Define dimensional capacity mathematically.** Specify the physical meaning of slots, state spaces, occupation, symmetry transformations, and dynamical evolution.
-2. **Derive the gravitational counting rules.** Establish why energy and surface area produce the stated counts from a deeper principle, and audit the small-sphere curvature relation.
-3. **Derive quantum structure.** Establish the amplitude and frequency rules, multi-mode statistics, locality, and the continuum limit from the underlying model.
-4. **Derive the particle and gauge structure.** Explain why the sign split, allowed symmetries, and three families are necessary.
-5. **Reproduce and derive the quark matrix.** Provide a complete fit script, input dataset, parameter uncertainties, and a prespecified validation.
-6. **Resolve the second-slot branch.** Determine the vacuum structure from the rules rather than choosing branches after measurements.
-7. **Develop a distinctive quantitative prediction.** A controlled finite-capacity correction to an existing observable would be particularly valuable if it could be derived and tested.
-
-## 10. Conclusion
-
-Possibility Relativity is a proposed foundational framework exploring whether finite dimensional capacity and state occupancy can provide a common mathematical basis for general relativity, quantum field theory, and the particle structure of the Standard Model.
-
-Its most compelling feature is the possibility that gravity, relativistic motion, matter, and interactions could all emerge from constraints on available states. Its strongest scientific practice is the explicit separation between the core and speculative results, including unsuccessful attempts.
-
-The central unresolved issue is whether the capacity principle generates those structures independently or merely expresses established physics in a shared vocabulary.
-
-**The next decisive step is not to accumulate more numerical matches, but to reduce independent assumptions and derive a prediction that distinguishes the framework from existing theories.**
-
----
-
-*Scope: Preliminary evaluation of the two supplied model documents. Equations reproduce or clarify the proposed relationships and highlight their conditional nature. No source code, experimental references, or full mathematical derivations were independently audited.*
+1. David Tong, [General Relativity, chapter 4, The Einstein Equations](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html). Background on Einstein's equation, the Bianchi identity, and local conservation.
+2. Aziz and Howl, [Classical theories of gravity produce entanglement](https://arxiv.org/abs/2510.19714). One position in the debate about interpreting gravitational entanglement.
+3. [Classical gravity cannot mediate entanglement](https://arxiv.org/abs/2511.07348). A response disputing that interpretation.
+4. Lelli, McGaugh, and Schombert, [SPARC: Mass Models for 175 Disk Galaxies with Spitzer Photometry and Accurate Rotation Curves](https://arxiv.org/abs/1606.09251). Rotation curves and baryonic mass models.
