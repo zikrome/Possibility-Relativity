@@ -538,7 +538,7 @@ Parts of this model have been reached by other routes. These should be cited and
 
 - the thirteenth carrier: "B - L" extensions of the Standard Model
 
-- gravity from finite capacity: "Causal Capacity Relativity" (thesis draft, GitHub user j10leblanc), whose gravity count appears to match 3.1. Seen only in excerpts so far.
+- gravity from finite capacity: "Causal Capacity Relativity" (thesis draft, GitHub user j10leblanc), whose gravity count appears to match 3.1. Seen only in excerpts so far and found after looking for a name for this theory that was not taken after finishing the core. They differ but we may be onto a similar foundational point.
 
 ## 10. Checks
 
